@@ -1,0 +1,21 @@
+/* content.js sets two attributes on <html>:
+     data-xfb-mode = all | home | show
+     data-xfb-page = home | explore | other
+   If X changes its layout again, the selectors below are what to update. */
+
+/* "Hide All" and "Hide Home": the home feed (the post box stays) */
+html[data-xfb-page="home"]:not([data-xfb-mode="show"]) main section,
+html[data-xfb-page="home"]:not([data-xfb-mode="show"]) main article,
+html[data-xfb-page="home"]:not([data-xfb-mode="show"]) main [role="article"] {
+  display: none !important;
+}
+
+/* "Hide All" only: Explore content (the search box stays) */
+html[data-xfb-page="explore"][data-xfb-mode="all"] main > div > :not([data-top-chrome]) {
+  display: none !important;
+}
+
+/* "Hide All" only: news, trends and who-to-follow in the right column */
+html[data-xfb-mode="all"] aside section {
+  display: none !important;
+}

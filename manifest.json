@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Feed Blocker for X",
+  "version": "1.0.0",
+  "description": "Hide the home feed, Explore and trends on X. Search, posting and profiles keep working.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*"
+      ],
+      "css": [
+        "hide.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
