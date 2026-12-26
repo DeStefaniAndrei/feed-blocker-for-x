@@ -1,6 +1,6 @@
 # Feed Blocker for X
 
-A small Chrome extension that hides the feed on X. Search, posting, notifications and profiles keep working.
+After the new X update, my old feed blocker extension stopped working, so I made this one that now works properly.
 
 ## Modes
 
